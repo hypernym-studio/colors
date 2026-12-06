@@ -22,9 +22,10 @@
 
 ## Features
 
-- TypeScript friendly
-- Fully tree-shakeable
-- No dependencies
+- Written in TypeScript
+- Built-in Type Declarations
+- Fully Tree-shakeable
+- No Dependencies
 
 ## Usage
 
@@ -38,6 +39,8 @@ See a list of all available [colors](./src/index.ts).
 
 ## License
 
-Developed in 🇭🇷 Croatia, © Hypernym Studio.
+Developed in 🇭🇷 Croatia.
 
-Released under the [MIT](LICENSE.txt) license.
+Copyright © Ivo Dolenc.
+
+Licensed under the [MIT](LICENSE.txt) License.
