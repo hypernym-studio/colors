@@ -1,7 +1,7 @@
 {
   "name": "@hypernym/colors",
   "version": "1.0.8",
-  "author": "Hypernym Studio",
+  "author": "Ivo Dolenc",
   "description": "Ultra lightweight color utilities for console.",
   "license": "MIT",
   "repository": {
@@ -41,8 +41,8 @@
     "prepublishOnly": "pnpm build"
   },
   "peerDependencies": {
-    "@types/node": ">=20.0.0",
-    "typescript": ">=5.0.0"
+    "@types/node": ">=24.0.0",
+    "typescript": ">=6.0.0"
   },
   "peerDependenciesMeta": {
     "@types/node": {
@@ -53,13 +53,14 @@
     }
   },
   "devDependencies": {
-    "@hypernym/bundler": "^0.32.2",
-    "@hypernym/changelog": "^0.3.0",
-    "@hypernym/oxlint-config": "^0.1.0",
-    "@hypernym/tsconfig": "^2.7.0",
-    "@types/node": "^25.5.1",
-    "oxfmt": "^0.43.0",
-    "oxlint": "^1.58.0",
-    "typescript": "^5.9.3"
+    "@hypernym/bundler": "^0.40.0",
+    "@hypernym/changelog": "^0.10.1",
+    "@hypernym/oxfmt-config": "^0.10.0",
+    "@hypernym/oxlint-config": "^0.10.0",
+    "@hypernym/tsconfig": "^3.1.0",
+    "@types/node": "^26.6.11",
+    "oxfmt": "^0.81.0",
+    "oxlint": "^1.96.0",
+    "typescript": "^7.0.2"
   }
 }
